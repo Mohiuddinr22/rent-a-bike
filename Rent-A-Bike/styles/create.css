@@ -1,0 +1,81 @@
+/* #body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    min-height: 50vh;
+}
+
+#content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 80%;
+    width: 40%;
+    border: 1px solid rgba(0,0,0,0.3);
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px rgb(0,0,0);
+}
+
+#btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#btns button{
+    margin: 5px 10px;
+}
+
+th{
+    width: 50%;
+    text-align: right;
+}
+td{
+    width: 50%;
+} */
+
+#body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    min-height: 50vh;
+    overflow: hidden;
+}
+#content {
+    padding: 10px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    width: 800px;
+    height: 700px;
+    border: 1px solid rgba(0,0,0,0.3);
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px rgb(0,0,0);
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.inputs{
+    width: 100%;
+}
+#form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 60%;
+    height: auto;
+}
+#buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#buttons button {
+    margin: 0px 5px;
+}
+  

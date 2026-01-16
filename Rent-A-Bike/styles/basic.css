@@ -1,0 +1,39 @@
+input::placeholder{
+    font-style: italic;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height:20vh;
+}
+
+div{
+    margin: 10px 5px;
+}
+
+#btns{
+    display: flex;
+    justify-content: right;
+    align-items: right;
+}
+
+#btns button{
+    margin: 5px;
+}
+
+#contents{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#contents .details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}

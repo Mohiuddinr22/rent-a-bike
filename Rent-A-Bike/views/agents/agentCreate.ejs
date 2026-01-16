@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Agent</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/create.css" />
+  </head>
+  <body>
+    <%- include('../layouts/navbar') %>
+    <div id="body">
+      <div id="content" class="bg-light">
+        <h1><u>Add New Agent</u></h1>
+        <form
+          action="/agents/newAgent"
+          method="post"
+          id="form"
+          class="row g-3 needs-validation"
+          novalidate
+        >
+          <div class="inputs">
+            <label for="agentID" class="form-label fw-bold">Agent-ID</label>
+            <input
+              type="text"
+              name="agentID"
+              id="agentID"
+              class="form-control"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Enter a valid ID!</div>
+          </div>
+          <div class="inputs">
+            <label for="name" class="form-label fw-bold">Name</label>
+            <input
+              type="text"
+              name="name"
+              id="name"
+              class="form-control"
+              minlength="5"
+              maxlength="50"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Enter a valid name!</div>
+          </div>
+          <div class="inputs">
+            <label for="email" class="form-label fw-bold">Email</label>
+            <input
+              type="text"
+              name="email"
+              id="email"
+              class="form-control"
+              minlength="5"
+              maxlength="50"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Enter a valid email!</div>
+          </div>
+          <div class="inputs">
+            <label for="password" class="form-label fw-bold">Password</label>
+            <input
+              type="text"
+              name="password"
+              id="password"
+              class="form-control"
+              minlength="8"
+              maxlength="50"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">
+              Password must be atleast 8 characters!
+            </div>
+          </div>
+          <div class="inputs">
+            <label for="NID" class="form-label fw-bold">NID</label>
+            <input
+              type="text"
+              name="NID"
+              id="NID"
+              class="form-control"
+              minlength="11"
+              maxlength="11"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Enter a valid NID!</div>
+          </div>
+          <div class="inputs">
+            <label for="address" class="form-label fw-bold">Address</label>
+            <input
+              type="text"
+              name="address"
+              id="address"
+              class="form-control"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Enter a valid address!</div>
+          </div>
+          <div class="inputs">
+            <label for="standCount" class="form-label fw-bold"
+              >Stand-Count</label
+            >
+            <input
+              type="number"
+              name="standCount"
+              id="standCount"
+              class="form-control"
+              min="0"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Enter a valid stand count!</div>
+          </div>
+          <div class="inputs">
+            <label for="standIds" class="form-label fw-bold">Stand-IDs</label>
+            <input
+              type="text"
+              name="standIds"
+              id="standIds"
+              class="form-control"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Enter valid stand-ID!</div>
+          </div>
+          <div class="inputs">
+            <label for="salary" class="form-label fw-bold">Salary</label>
+            <input
+              type="text"
+              name="salary"
+              id="salary"
+              class="form-control"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Enter a valid salary!</div>
+          </div>
+          <div class="inputs">
+            <label for="cps" class="form-label fw-bold">CPS</label>
+            <input
+              type="text"
+              name="cps"
+              id="cps"
+              class="form-control"
+              required
+            />
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Enter a valid cps!</div>
+          </div>
+          <div id="buttons" class="col-2">
+            <button type="submit" class="btn btn-success">Register</button>
+            <button
+              type="button"
+              onclick="location.href='/agents'"
+              class="btn btn-primary"
+            >
+              Cancel
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <script src="/validation.js"></script>
+    <!-- <h1>Add New Agent</h1>
+              <div class="table-responsive">
+                  <table class="table table-borderless table-light">
+                      <form action="/agents/newAgent" method="post">
+                      <tr>
+                      <th><label for="agentID">Agent-ID :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="agentID"
+                          id="agentID"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="name">Name :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="name"
+                          id="name"
+                          minlength="5"
+                          maxlength="50"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="email">Email :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="email"
+                          id="email"
+                          minlength="5"
+                          maxlength="50"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="password">Password :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="password"
+                          id="password"
+                          minlength="8"
+                          maxlength="50"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="NID">NID :</label></th>
+                      <td>
+                          <input type="text" name="NID" id="NID" minlength="11" maxlength="11"/>
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="contact">Contact :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="contact"
+                          id="contact"
+                          minlength="11"
+                          maxlength="11"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                          <th><label for="address">Address :</label></th>
+                          <td>
+                          <input
+                              type="text"
+                              name="address"
+                              id="address"
+                          />
+                          </td>
+                      </tr>
+                      <tr>
+                      <th><label for="standCount">Stand-Count :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="standCount"
+                          id="standCount"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="standIds">Stand-IDs :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="standIds"
+                          id="standIds"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="salary">Salary :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="salary"
+                          id="salary"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="cps">CPS :</label></th>
+                      <td>
+                          <input type="text" name="cps" id="cps" />
+                      </td>
+                      </tr>
+                  </table>
+              </div> -->
+  </body>
+</html>

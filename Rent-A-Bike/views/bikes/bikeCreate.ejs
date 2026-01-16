@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Bike</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/create.css" />
+  </head>
+  <body>
+    <%- include('../layouts/navbar') %>
+    <div id="body">
+        <div id="content" class="bg-light">
+            <h1>Add New Bike</h1>
+              <div class="table-responsive">
+                  <table class="table table-borderless table-light">
+                      <form action="/bikes/newBike" method="post">
+                      <tr>
+                      <th><label for="bikeID">Bike-ID :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="bikeID"
+                          id="bikeID"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="model">Model :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="model"
+                          id="model"
+                          minlength="1"
+                          maxlength="50"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="type">Type :</label></th>
+                      <td>
+                        <select name="type" id="type">
+                            <option value="Mountain Bike">Mountain Bike</option>
+                            <option value="Road Bike">Road Bike</option>
+                            <option value="Hybrid Bike">Hybrid Bike</option>
+                            <option value="Cruiser Bike">Cruiser Bike</option>
+                            <option value="BMX Bike">BMX Bike</option>
+                            <option value="Touring Bike">Touring Bike</option>
+                            <option value="Folding Bike">Folding Bike</option>
+                            <option value="Cyclocross Bike">Cyclocross Bike</option>
+                            <option value="Track Bike">Track Bike</option>
+                            <option value="Fixed-Gear Bike">Fixed-Gear Bike</option>
+                            <option value="Recumbent Bike">Recumbent Bike</option>
+                            <option value="Electric Bike">Electric Bike</option>
+                            <option value="Fat Bike">Fat Bike</option>
+                            <option value="City Bike">City Bike</option>
+                            <option value="Gravel Bike">Gravel Bike</option>
+                            <option value="Tandem Bike">Tandem Bike</option>
+                            <option value="Cargo Bike">Cargo Bike</option>
+                            <option value="Triathlon Bike">Triathlon Bike</option>
+                            <option value="Enduro Bike">Enduro Bike</option>
+                            <option value="Downhill Bike">Downhill Bike</option>
+                            <option value="Trail Bike">Trail Bike</option>
+                            <option value="Cross Country Bike">Cross Country Bike</option>
+                            <option value="All-Mountain Bike">All-Mountain Bike</option>
+                            <option value="Dirt Jump Bike">Dirt Jump Bike</option>
+                            <option value="Freestyle BMX">Freestyle BMX</option>
+                            <option value="Flatland BMX">Flatland BMX</option>
+                            <option value="Touring E-Bike">Touring E-Bike</option>
+                            <option value="Commuter Bike">Commuter Bike</option>
+                            <option value="Folding E-Bike">Folding E-Bike</option>
+                            <option value="Touring Road Bike">Touring Road Bike</option>
+                            <option value="Compact Road Bike">Compact Road Bike</option>
+                            <option value="Fitness Bike">Fitness Bike</option>
+                            <option value="Adventure Bike">Adventure Bike</option>
+                            <option value="Bikepacking Bike">Bikepacking Bike</option>
+                            <option value="Rigid Mountain Bike">Rigid Mountain Bike</option>
+                            <option value="Kids' Bike">Kids' Bike</option>
+                            <option value="Balance Bike">Balance Bike</option>
+                            <option value="Tricycle">Tricycle</option>
+                            <option value="Hardtail Mountain Bike">Hardtail Mountain Bike</option>
+                            <option value="Full-Suspension Mountain Bike">Full-Suspension Mountain Bike</option>
+                            <option value="Singlespeed Bike">Singlespeed Bike</option>
+                            <option value="Step-Through Bike">Step-Through Bike</option>
+                            <option value="Mini BMX">Mini BMX</option>
+                            <option value="BMX Race Bike">BMX Race Bike</option>
+                            <option value="Gravel E-Bike">Gravel E-Bike</option>
+                            <option value="Mini Velo">Mini Velo</option>
+                            <option value="Mixte Bike">Mixte Bike</option>
+                            <option value="Penny Farthing">Penny Farthing</option>
+                            <option value="Chopper Bike">Chopper Bike</option>
+                            <option value="Street Bike">Street Bike</option>
+                            <option value="Sport Bike">Sport Bike</option>
+                            <option value="Standard Motorcycle">Standard Motorcycle</option>
+                            <option value="Dual-Sport Motorcycle">Dual-Sport Motorcycle</option>
+                            <option value="Scooter">Scooter</option>
+                            <option value="Moped">Moped</option>
+                            <option value="Off-Road Bike">Off-Road Bike</option>
+                            <option value="Dirt Bike">Dirt Bike</option>
+                            <option value="Supermoto">Supermoto</option>
+                            <option value="Café Racer">Café Racer</option>
+                            <option value="Bobber">Bobber</option>
+                            <option value="Scrambler">Scrambler</option>
+                            <option value="Flat Tracker">Flat Tracker</option>
+                            <option value="Mini Bike">Mini Bike</option>
+                            <option value="Pocket Bike">Pocket Bike</option>
+                            <option value="Electric Motorcycle">Electric Motorcycle</option>
+                            <option value="Electric Scooter">Electric Scooter</option>
+                            <option value="Fat Tire Bike">Fat Tire Bike</option>
+                            <option value="Trial Bike">Trial Bike</option>
+                            <option value="Motorized Bicycle">Motorized Bicycle</option>
+                            <option value="Trials Motorcycle">Trials Motorcycle</option>
+                            <option value="Vintage Motorcycle">Vintage Motorcycle</option>
+                            <option value="Retro Motorcycle">Retro Motorcycle</option>
+                            <option value="Classic Motorcycle">Classic Motorcycle</option>
+                            <option value="Electric Moped">Electric Moped</option>
+                            <option value="Kick Scooter">Kick Scooter</option>
+                            <option value="Hoverboard">Hoverboard</option>
+                            <option value="Unicycle">Unicycle</option>
+                            <option value="Electric Unicycle">Electric Unicycle</option>
+                            <option value="Trike Motorcycle">Trike Motorcycle</option>
+                        </select>
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="brand">Brand :</label></th>
+                      <td>
+                          <select name="brand" id="brand">
+                            <option value="Harley-Davidson">Harley-Davidson</option>
+                            <option value="Ducati">Ducati</option>
+                            <option value="BMW">BMW</option>
+                            <option value="Yamaha">Yamaha</option>
+                            <option value="Honda">Honda</option>
+                            <option value="Kawasaki">Kawasaki</option>
+                            <option value="Suzuki">Suzuki</option>
+                            <option value="Triumph">Triumph</option>
+                            <option value="Indian">Indian</option>
+                            <option value="KTM">KTM</option>
+                            <option value="Aprilia">Aprilia</option>
+                            <option value="Royal Enfield">Royal Enfield</option>
+                            <option value="MV Agusta">MV Agusta</option>
+                            <option value="Moto Guzzi">Moto Guzzi</option>
+                            <option value="Husqvarna">Husqvarna</option>
+                            <option value="Benelli">Benelli</option>
+                            <option value="Victory">Victory</option>
+                            <option value="Bajaj">Bajaj</option>
+                            <option value="Hero">Hero</option>
+                            <option value="Mahindra">Mahindra</option>
+                            <option value="Norton">Norton</option>
+                            <option value="Bimota">Bimota</option>
+                            <option value="Can-Am">Can-Am</option>
+                            <option value="GASGAS">GASGAS</option>
+                            <option value="Zongshen">Zongshen</option>
+                            <option value="SYM">SYM</option>
+                            <option value="CFMoto">CFMoto</option>
+                            <option value="Zero Motorcycles">Zero Motorcycles</option>
+                            <option value="Energica">Energica</option>
+                            <option value="Lightning Motorcycles">Lightning Motorcycles</option>
+                            <option value="Arcimoto">Arcimoto</option>
+                            <option value="Trek">Trek</option>
+                            <option value="Giant">Giant</option>
+                            <option value="Specialized">Specialized</option>
+                            <option value="Cannondale">Cannondale</option>
+                            <option value="Santa Cruz">Santa Cruz</option>
+                            <option value="Marin">Marin</option>
+                            <option value="Raleigh">Raleigh</option>
+                            <option value="GT">GT</option>
+                            <option value="Kona">Kona</option>
+                            <option value="Huffy">Huffy</option>
+                            <option value="Schwinn">Schwinn</option>
+                            <option value="Jamis">Jamis</option>
+                            <option value="Canyon">Canyon</option>
+                            <option value="Surlly">Surlly</option>
+                            <option value="Transition">Transition</option>
+                            <option value="Fuji">Fuji</option>
+                            <option value="Sixthreezero">Sixthreezero</option>
+                            <option value="Felt">Felt</option>
+                            <option value="Orbea">Orbea</option>
+                            <option value="Electra">Electra</option>
+                            <option value="Evil">Evil</option>
+                            <option value="Rocky Mountain">Rocky Mountain</option>
+                            <option value="Niner">Niner</option>
+                            <option value="Ibis">Ibis</option>
+                            <option value="Mongoose">Mongoose</option>
+                            <option value="Woom">Woom</option>
+                            <option value="Yeti Cycles">Yeti Cycles</option>
+                            <option value="Acheer">Acheer</option>
+                            <option value="Giordana">Giordana</option>
+                            <option value="Bianchi">Bianchi</option>
+                            <option value="Cube">Cube</option>
+                            <option value="Salsa">Salsa</option>
+                            <option value="Cervelo">Cervelo</option>
+                            <option value="Merida">Merida</option>
+                            <option value="Vilano">Vilano</option>
+                            <option value="6KU">6KU</option>
+                            <option value="Kestrel">Kestrel</option>
+                            <option value="Montague">Montague</option>
+                            <option value="Sage Titanium Bicycles">Sage Titanium Bicycles</option>
+                            <option value="Priority Bicycle">Priority Bicycle</option>
+                            <option value="Addmotor">Addmotor</option>
+                            <option value="Pure Fix Bikes">Pure Fix Bikes</option>
+                            <option value="Fortified Bikes">Fortified Bikes</option>
+                            <option value="Scotto">Scotto</option>
+                            <option value="Colnago">Colnago</option>
+                            <option value="Magnum Bikes">Magnum Bikes</option>
+                            <option value="Brompton">Brompton</option>
+                            <option value="Tommaso">Tommaso</option>
+                            <option value="Alchemy Bikes">Alchemy Bikes</option>
+                            <option value="All-City Bikes">All-City Bikes</option>
+                            <option value="Ghost Cycles">Ghost Cycles</option>
+                            <option value="Devinici Bikes">Devinici Bikes</option>
+                            <option value="Beio Bikes">Beio Bikes</option>
+                            <option value="Critical / Retrospec Cycles">Critical / Retrospec Cycles</option>
+                            <option value="Co-Op Cycles">Co-Op Cycles</option>
+                            <option value="Marcy Bikes">Marcy Bikes</option>
+                            <option value="Exerpeutic Bikes">Exerpeutic Bikes</option>
+                            <option value="Firmstrong">Firmstrong</option>
+                            <option value="Pinarello">Pinarello</option>
+                          </select>
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="rph">RPH :</label></th>
+                      <td>
+                          <input type="text" name="rph" id="rph" min="0"/>
+                      </td>
+                      </tr>
+                      <tr>
+                      <th><label for="standID">Stand-ID :</label></th>
+                      <td>
+                          <input
+                          type="text"
+                          name="standID"
+                          id="standID"
+                          />
+                      </td>
+                      </tr>
+                      <tr>
+                          <th><label for="condition">Condition :</label></th>
+                          <td>
+                          <select name="condition" id="condition">
+                            <option value="Very Bad">Very Bad</option>
+                            <option value="Bad">Bad</option>
+                            <option value="Normal">Normal</option>
+                            <option value="Good">Good</option>
+                            <option value="Very Good">Very Good</option>
+                            <option value="Excellent">Excellent</option>
+                          </select>
+                          </td>
+                      </tr>
+                      <tr>
+                      <th><label for="status">Status :</label></th>
+                      <td>
+                          <select name="status" id="status">
+                            <option value="Available">Available</option>
+                            <option value="Unvailable">Unvailable</option>
+                          </select>
+                      </td>
+                      </tr>
+                      <tr>
+                        <th><label for="rating">Rating :</label></th>
+                        <td>
+                            <input
+                            type="text"
+                            name="rating"
+                            id="rating"
+                            />
+                        </td>
+                        </tr>
+                  </table>
+              </div>
+              <div id="btns">
+                  <button type="submit" class="btn btn-success">Register</button>
+              </form>
+              <button onclick="location.href='/bikes'" class="btn btn-primary">Cancel</button>
+              </div>
+          </div>
+    </div>
+  </body>
+</html>

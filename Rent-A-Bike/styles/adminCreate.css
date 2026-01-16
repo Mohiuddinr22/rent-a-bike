@@ -1,0 +1,39 @@
+#body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  min-height: 50vh;
+}
+#content {
+  padding: 10px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 30vw;
+  height: 50vh;
+  border: 1px solid rgba(0,0,0,0.3);
+  border-radius: 5px;
+  box-shadow: 0px 0px 5px rgb(0,0,0);
+}
+.inputs{
+  width: 100%;
+}
+#form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  overflow-y: auto;
+  width: 60%;
+}
+#buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#buttons button {
+  margin: 0px 5px;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bikes</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/user.css" />
+  </head>
+  <body>
+    <%- include('../layouts/navbar') %>
+    <div id="body">
+      <div id="heading">
+        <h1>All Bikes</h1>
+        <div id="header">
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+          <form action="/bikes/newBike" method="get">
+            <button type="submit" class="btn btn-primary">New Bike</button>
+          </form>
+        </div>
+      </div>
+      <div id="table" class="table-responsive">
+        <table border="1" class="table table-bordered">
+          <thead class="p-3 mb-2 bg-info-subtle text-info-emphasis">
+            <tr class="table-dark">
+              <th>Bike-ID</th>
+              <th>Model</th>
+              <th>Type</th>
+              <th>Brand</th>
+              <th>RPH</th>
+              <th>StandID</th>
+              <th>Condition</th>
+              <th>Status</th>
+              <th>Rating</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% for(let b of bikes){ %>
+            <tr class="table-light">
+              <td><%= b.bikeID %></td>
+              <td>
+                <a
+                  class="link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover"
+                  href="/bikes/<%= b.bikeID %>"
+                  ><%= b.model %></a
+                >
+              </td>
+              <td><%= b.type %></td>
+              <td><%= b.brand %></td>
+              <td><%= b.rph %></td>
+              <td><%= b.standID %></td>
+              <td><%= b.condition %></td>
+              <td><%= b.status %></td>
+              <td><%= b.rating %></td>
+            </tr>
+            <% } %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
